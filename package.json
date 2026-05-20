@@ -1,0 +1,20 @@
+{
+  "name": "herely-auth-ui",
+  "version": "1.0.0",
+  "description": "High-fidelity, cinematic Auth UI sub-project for Herely. Hand off directly to developers/interns to write the backend API integrations.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve ."
+  },
+  "keywords": [
+    "herely",
+    "authentication",
+    "ui",
+    "react",
+    "glassmorphism",
+    "cinematic"
+  ],
+  "author": "Herely Core Team",
+  "license": "MIT"
+}
